@@ -1,0 +1,10 @@
+Skenario,Model,Parameter terbaik
+S1: Tanpa handling imbalance,Naive Bayes,{'clf__var_smoothing': 1e-09}
+S1: Tanpa handling imbalance,Random Forest,"{'clf__max_depth': 10, 'clf__min_samples_leaf': 1, 'clf__n_estimators': 200}"
+S1: Tanpa handling imbalance,KNN,"{'clf__metric': 'manhattan', 'clf__n_neighbors': 15}"
+S2: Dengan SMOTE,Naive Bayes,{'clf__var_smoothing': 1e-09}
+S2: Dengan SMOTE,Random Forest,"{'clf__max_depth': 20, 'clf__min_samples_leaf': 3, 'clf__n_estimators': 400}"
+S2: Dengan SMOTE,KNN,"{'clf__metric': 'manhattan', 'clf__n_neighbors': 15}"
+S3: Dengan class weighting,Naive Bayes,{'clf__var_smoothing': 1e-09}
+S3: Dengan class weighting,Random Forest,"{'clf__max_depth': None, 'clf__min_samples_leaf': 3, 'clf__n_estimators': 200}"
+S3: Dengan class weighting,KNN,"{'clf__metric': 'manhattan', 'clf__n_neighbors': 15}"
